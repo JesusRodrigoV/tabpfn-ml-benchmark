@@ -1,0 +1,7 @@
+Dataset,Modelo,Accuracy,F1,ROC-AUC,Fit (s),Predict (s)
+German Credit,Random Forest,0.7033,0.8195,0.6479,45.288,0.04760
+German Credit,Gradient Boosting,0.6800,0.7957,0.6638,82.067,0.00814
+German Credit,TabPFN,0.7667,0.8472,0.7696,1.311,1.60704
+Crop,Random Forest,0.9939,0.9939,1.0000,59.919,0.04643
+Crop,Gradient Boosting,0.9909,0.9909,1.0000,851.132,0.03933
+Crop,TabPFN,0.9924,0.9924,1.0000,1.435,3.81616

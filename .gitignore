@@ -19,6 +19,7 @@ datasets_respaldo/
 *.csv
 !Crop_recommendation.csv
 !german_credit_data.csv
+!figuras/resultados_metricas.csv
 
 # Generated figures
 
